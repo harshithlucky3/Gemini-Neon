@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 68" width="1200" height="68" fill="none">
+  <defs>
+    <filter id="fGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 1; }
+      }
+      .pulse { animation: breathe 3.2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="66" rx="12" fill="#080707" stroke="#FF8A3D" stroke-opacity="0.18" stroke-width="1"/>
+  <g transform="translate(36, 22)" class="pulse" filter="url(#fGlow)">
+    <path d="M12 0 C12.5 7.5 16.5 11.5 24 12 C16.5 12.5 12.5 16.5 12 24 C11.5 16.5 7.5 12.5 0 12 C7.5 11.5 11.5 7.5 12 0 Z"
+          stroke="#FF9B4A" stroke-width="1.6" fill="#FFF1DC" fill-opacity="0.2"/>
+  </g>
+  <text x="74" y="38" class="mono" font-size="10.5" letter-spacing="2.4" fill="#9E8C80">GEMINI NEON 2 · PROCEDURAL CYCLES CONCEPT</text>
+  <text x="1164" y="38" text-anchor="end" class="mono" font-size="10.5" letter-spacing="2.2" fill="#D98B54">CLICK HERO REEL FOR 1440P MASTER ↗</text>
+</svg>

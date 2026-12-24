@@ -1,0 +1,2 @@
+import subprocess
+print(subprocess.run(r'''cd /content/n; date +%T; grep -h DEV lane_*.log | sort | uniq -c; for d in frames test; do echo $d $(ls $d/f????.exr 2>/dev/null | wc -l); done; for l in lane_*.log; do echo $l $(grep DONE $l | tail -4 | tr '\n' ' '); done; grep -hiE "error|out of memory|traceback" lane_*.log | sort | uniq -c | head -5; nvidia-smi --query-gpu=utilization.gpu,memory.used --format=csv,noheader''',shell=True,capture_output=True,text=True,executable='/bin/bash').stdout)
